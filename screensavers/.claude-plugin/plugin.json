@@ -1,0 +1,21 @@
+{
+  "name": "screensavers",
+  "version": "1.0.0",
+  "description": "29 animated screensavers behind your Claude Code terminal, from Starfield and 3D Pipes to a night drive through Tokyo. They speed up while Claude works.",
+  "author": {
+    "name": "Druthulu",
+    "url": "https://github.com/Druthulu"
+  },
+  "homepage": "https://github.com/Druthulu/claude-code-screensavers",
+  "repository": "https://github.com/Druthulu/claude-code-screensavers",
+  "license": "LicenseRef-MIT-Commons-Clause",
+  "keywords": [
+    "screensaver",
+    "terminal",
+    "animation",
+    "background",
+    "braille",
+    "ambient"
+  ],
+  "types": "./types/index.d.ts"
+}

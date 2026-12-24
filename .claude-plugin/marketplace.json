@@ -1,0 +1,14 @@
+{
+  "name": "druthulu",
+  "description": "Screensavers for the Claude Code terminal.",
+  "owner": {
+    "name": "Druthulu"
+  },
+  "plugins": [
+    {
+      "name": "screensavers",
+      "source": "./screensavers",
+      "description": "29 animated screensavers behind your Claude Code terminal, from Starfield and 3D Pipes to a night drive through Tokyo. They speed up while Claude works."
+    }
+  ]
+}
